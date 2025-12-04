@@ -1,141 +1,190 @@
+/* Estructura Principal */
 .page {
-  --background: #fafafa;
-  --foreground: #fff;
-
-  --text-primary: #000;
-  --text-secondary: #666;
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
+  width: 100%;
   display: flex;
-  min-height: 100%;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+  flex-direction: column;
 }
 
-.main {
+.heroSection {
+  background-color: var(--dark);
+  position: relative;
+  color: var(--white);
+  padding: 4rem 20px;
   display: flex;
-  min-height: 100vh;
-  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.bgGif {
+  z-index: 0;
+  opacity: 0.6;
+}
+
+.heroContent {
+position: relative;
+z-index: 1;
+color: var(--white);
+}
+
+.heroSection h1 {
+  font-size: 4rem;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.heroSection p {
+  font-size: 1.5rem;
   max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+  margin-bottom: 2rem;
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
-}
-
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
-}
-
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
-}
-
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-.ctas {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
-}
-
-.ctas a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
+.readMoreButton {
+  background-color: var(--white);
+  color: var(--dark);
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
   cursor: pointer;
-  width: fit-content;
-  font-weight: 500;
+  margin-top: 1rem;
+  transition: background 0.3s ease;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.readMoreButton:hover {
+  background-color: #fafafa;
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+.advicesContainer {
+  max-width: var(--container-width);
+  margin: 4rem auto;
+  padding: 0 20px;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
-  }
-
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
-  }
+.infoContainer {
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+  border-left: 4px solid var(--pink);
+  padding-left: 1rem;
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
-  }
-
-  .intro {
-    gap: 16px;
-  }
-
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr); 
+  gap: 2rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
+.bigGridContainer {
+  grid-column: span 6; 
+  background: var(--white);
+  border: 1px solid #ddd;
+  padding-bottom: 1rem;
+}
+
+.smallGridContainer {
+  grid-column: span 4; 
+  min-height: 250px;
+  background: var(--gray);
+  border: 1px solid #ddd;
+}
+
+.headerAdvice, .footerNew {
+  width: 100%;
+  height: 250px;
+  background-color: #ccc; 
+  margin-bottom: 1rem;
+}
+
+.infoNew h1 {
+  font-size: 1.5rem;
+  padding: 0 1rem;
+  color: var(--dark);
+}
+
+.exploreButton {
+  font-size: 0.9rem;
+  color: var(--pink);
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0 1rem;
+  cursor: pointer;
+}
+
+.scheduleContainer {
+  background-color: var(--gray);
+  padding: 4rem 20px;
+}
+
+.scheduleContainer .infoContainer {
+  max-width: var(--container-width);
+  margin: 0 auto 3rem auto;
+  border: none;
+  padding: 0;
+  text-align: center;
+}
+
+.selectorsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.selectorContainer {
+  background: var(--white);
+  padding: 2rem;
+  width: 300px; 
+  border: 1px solid #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s;
+}
+
+.selectorContainer:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink);
+}
+
+.titleWithColour {
+  color: var(--pink);
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-top: -0.5rem;
+}
+
+.selectorInfo {
+  margin: 1rem 0;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.catalogContainer {
+  width: 100%;
+  background-color: var(--dark);
+  color: var(--white);
+  padding: 4rem 20px;
+  text-align: center;
+}
+
+.catalogImage {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .gridContainer {
+    grid-template-columns: 1fr;
   }
-
-  .page {
-    --background: #000;
-    --foreground: #000;
-
-    --text-primary: #000000;
-    --text-secondary: #0000;
-
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
+  .bigGridContainer, .smallGridContainer {
+    grid-column: span 12;
+  }
+  .heroSection h1 {
+    font-size: 2.5rem;
   }
 }

@@ -2,181 +2,167 @@ import Image from "next/image";
 import styles from "./page.module.css";
 import Header from "@/components/HeaderVisitor";
 import Footer from "@/components/footer";
-//import Escudo from "@/components/iconos/escudo";
 
 export default function Home() {
   return (
-    
-    
-    
-    <div className="page">
+    <div className={styles.page}>
       <Header
-       user={{
-        name: "Max Sanchez",
-        avatar: "https://ui-avatars.com/api?name=Max+Sanchez",
-      }}
-//  onLogout={() => alert("Cerrar sesión")}
+        user={{
+          name: "Max Sanchez",
+          avatar: "https://ui-avatars.com/api?name=Max+Sanchez",
+        }}
       />
+      
       <main>
-       
-        <div >
-          
+        <div className={styles.heroSection}>
+          <Image
+            src = "https://amnoticias.com.mx/images/0hjbsdunras.gif"
+            fill
+            style = {{ objectFit: "cover" }}
+            className = {styles.bgGif}
+            unoptimized
+            />
           <h1>Ambulante</h1>
           <p>
-        
-              Apoyamos el cine documental como un dispositivo de transformación social.
+            Apoyamos el cine documental como un dispositivo de transformación social.
           </p>
-              <button label="Leer más" className="readMoreButton"/>
-          <p>
-          Ambulante
-          </p>
-          <p>
-          Apoyamos el cine documental como un dispositivo de transformación social.
-          </p>
-
+          <button className={styles.readMoreButton}>Leer más</button>
         </div>
-      
-        <div className="advicesContainer">
-          <div className="infoContainer">
-            Ahora en Ambulante
-            Descubre nuestras últimas noticias, textos y contenidos.
-          </div>
-          <div className="gridContainer">
-              <div className="bigGridContainer">
-              <div className="headerAdvice "></div>
-              <div className="infoNew">
-                <h1>Texto de prueba</h1>
-              </div>
-              <div>
-                  <h1 className="exploreButton">Ir a la publicación</h1>
-              </div>
-              </div>
-              <div className="bigGridContainer">
-              <div className="headerAdvice "></div>
-              <div className="infoNew">
-                <h1>Texto de prueba</h1>
-              </div>
-              <div>
-                  
-                  <h1 className="exploreButton">Ir a la publicación</h1>
-              </div>
-              </div>
-              <div className="smallGridContainer">
 
-              <div className="footerNew"></div>
-              <div>
-                  
-                  <h1 className="exploreButton">Ir a la publicación</h1>
-              </div>
-              </div>
-              <div className="smallGridContainer">
-                
-              </div>
-              <div className="smallGridContainer">
-                
-              </div>
-              <div className="smallGridContainer">
-                
-              </div>
+        {/* Sección Noticias */}
+        <div className={styles.advicesContainer}>
+          <div className={styles.infoContainer}>
+            <h2>Ahora en Ambulante</h2>
+            <p>Descubre nuestras últimas noticias, textos y contenidos.</p>
           </div>
+          
+          <div className={styles.gridContainer}>
+            {/* Noticia Grande 1 */}
+            <div className={styles.bigGridContainer}>
+              <div className={styles.headerAdvice}></div>
+              <div className={styles.infoNew}>
+                <h1>Convocatoria 2025</h1>
+              </div>
+              <div>
+                <h1 className={styles.exploreButton}>Ir a la publicación</h1>
+              </div>
+            </div>
 
+            {/* Noticia Grande 2 */}
+            <div className={styles.bigGridContainer}>
+              <div className={styles.headerAdvice}></div>
+              <div className={styles.infoNew}>
+                <h1>Resultados Vivero</h1>
+              </div>
+              <div>
+                <h1 className={styles.exploreButton}>Ir a la publicación</h1>
+              </div>
+            </div>
+
+            {/* Noticias Pequeñas */}
+            <div className={styles.smallGridContainer}>
+              <div className={styles.footerNew}></div>
+              <div>
+                <h1 className={styles.exploreButton}>Ir a la publicación</h1>
+              </div>
+            </div>
+            <div className={styles.smallGridContainer}>
+               <div className={styles.footerNew}></div>
+               {/* Contenido extra */}
+            </div>
+            <div className={styles.smallGridContainer}>
+               <div className={styles.footerNew}></div>
+               {/* Contenido extra */}
+            </div>
+          </div>
         </div>
-        <div className="scheduleContainer">
-          <div className="infoContainer">
+
+        {/* Sección Programas */}
+        <div className={styles.scheduleContainer}>
+          <div className={styles.infoContainer}>
             <h1>Nuestros programas</h1>
             <p>
-              
-              Nuestra misión es movilizar espacios de encuentro y acción colectiva para construir otros mundos a través del documental. Conoce cómo lo hacemos.
+              Nuestra misión es movilizar espacios de encuentro y acción colectiva para construir otros mundos a través del documental.
             </p>
           </div>
-          <div className="selectorsContainer">
-            <div className="selectorContainer">
-                <div>
-                  <h1> Ambulante</h1>
-                  <p className="titleWithColour">Gira</p>
-                </div>
-                <div>
-                  <p className="selectorInfo">Conoce más de nuestra Gira de cine itinerante.</p>
-                </div>
-                <div className="exploreButton">
-                  <p>Explora</p>
-                </div>
+          
+          <div className={styles.selectorsContainer}>
+            {/* Tarjeta Gira */}
+            <div className={styles.selectorContainer}>
+              <div>
+                <h1>Ambulante</h1>
+                <p className={styles.titleWithColour}>Gira</p>
+              </div>
+              <div>
+                <p className={styles.selectorInfo}>Conoce más de nuestra Gira de cine itinerante.</p>
+              </div>
+              <div className={styles.exploreButton}>
+                <p>Explora</p>
+              </div>
             </div>
-            <div className="selectorContainer">
-                <div>
-                  <h1> Ambulante</h1>
-                  <p className="titleWithColour">Presenta</p>
-                </div>
-                <div>
-                  <p className="selectorInfo">Circuito de exhibición de cine documental desde el quehacer colaborativo</p>
-                </div>
-                <div className="exploreButton">
-                  <p>Explora</p>
-                </div>
-            </div>
-            <div className="selectorContainer">
-                <div>
-                  <h1> Ambulante</h1>
-                  <p className="titleWithColour">Más Allá</p>
-                </div>
-                <div>
-                  <p className="selectorInfo">
-                    Proyecto de capacitación en producción documental
-                  </p>
-                </div>
-                <div className="exploreButton">
-                  <p>Explora</p>
-                </div>
-            </div>
-            <div className="selectorContainer">
-                <div>
-                  <h1> Ambulante</h1>
-                  <p className="titleWithColour">Ediciones</p>
-                </div>
-                <div>
-                  <p className="selectorInfo">
-                    Obras fundamentales para expandir la cultura del cine
-                  </p>
-                </div>
-                <div className="exploreButton">
-                  <p>Explora</p>
-                </div>
-            </div>
-            <div className="selectorContainer">
-                <div>
-                  <h1> Ambulante</h1>
-                  <p className="titleWithColour">Vivero</p>
-                </div>
-                <div>
-                  <p className="selectorInfo">
-                    Formación en prácticas documentales audiovisuales
-                  </p>
-                </div>
-                <div className="exploreButton">
-                  <p>Explora</p>
-                </div>
-            </div>
-          </div>
 
-        </div>
-        <div className="catalogContainer">
-          <div className="catalogImage">
-            <div>
-              <div className="infoContainer">
-              <p>
-              Conoce las películas que han pasado por Ambulante
-                Descrubre por temáticas, años, países y más
-              </p>
+            {/* Tarjeta Presenta */}
+            <div className={styles.selectorContainer}>
+              <div>
+                <h1>Ambulante</h1>
+                <p className={styles.titleWithColour}>Presenta</p>
               </div>
-              <div className="catalogButton">
-              <button label="Explorar catálogo"className="readMoreButton"/>
+              <div>
+                <p className={styles.selectorInfo}>Circuito de exhibición de cine documental.</p>
+              </div>
+              <div className={styles.exploreButton}>
+                <p>Explora</p>
+              </div>
+            </div>
+
+            {/* Tarjeta Más Allá */}
+            <div className={styles.selectorContainer}>
+              <div>
+                <h1>Ambulante</h1>
+                <p className={styles.titleWithColour}>Más Allá</p>
+              </div>
+              <div>
+                <p className={styles.selectorInfo}>Capacitación en producción documental.</p>
+              </div>
+              <div className={styles.exploreButton}>
+                <p>Explora</p>
+              </div>
+            </div>
+            
+            {/* Tarjeta Ediciones */}
+            <div className={styles.selectorContainer}>
+               <div>
+                <h1>Ambulante</h1>
+                <p className={styles.titleWithColour}>Ediciones</p>
+              </div>
+               <div>
+                  <p className={styles.selectorInfo}>Obras fundamentales.</p>
+               </div>
+               <div className={styles.exploreButton}>
+                  <p>Explora</p>
+               </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Sección Catálogo */}
+        <div className={styles.catalogContainer}>
+          <div className={styles.catalogImage}>
+            <div>
+              <div className={styles.infoContainer} style={{border: 'none'}}>
+                <p>
+                  Conoce las películas que han pasado por Ambulante. Descubre por temáticas, años, países y más.
+                </p>
+              </div>
+              <div className={styles.catalogButton}>
+                <button className={styles.readMoreButton}>Explorar catálogo</button>
               </div>
             </div>
           </div>
         </div>
+
       </main>
-      <Footer/>
+      <Footer />
     </div>
-  
   );
 }
