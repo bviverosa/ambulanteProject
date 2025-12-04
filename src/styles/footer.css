@@ -1,0 +1,153 @@
+/* Contenedor principal */
+.footer {
+    background: white;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    color: #333;
+  }
+  
+  .footer-container {
+    height: 200px;
+    padding: 0 20px;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* LOGO */
+  .footer-logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #222;
+  }
+  
+  /* DESKTOP NAV */
+  .nav-desktop {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.95rem;
+    transition: 0.2s;
+  }
+  
+  .nav-link:hover {
+    color: #0077cc;
+  }
+  
+  /* USER AREA */
+  .user-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logout-btn {
+    background: transparent;
+    border: none;
+    color: #d00;
+    cursor: pointer;
+  }
+  
+  /* Avatar */
+  .avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+  }
+  
+  /* BOTÓN MOBILE */
+  .mobile-btn {
+    background: transparent;
+    border: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    display: none;
+  }
+  
+  /* MOBILE MENU */
+  .mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 260px;
+    height: 100%;
+    background: #fff;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+    padding: 20px;
+    animation: slideIn 0.25s ease;
+  }
+  
+  @keyframes slideIn {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+  }
+  
+  .mobile-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+  }
+  
+  .close-btn {
+    background: transparent;
+    font-size: 1.8rem;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .mobile-links {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 15px;
+  }
+  
+  .mobile-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.1rem;
+  }
+  
+  .mobile-link:hover {
+    color: #0077cc;
+  }
+  
+  .mobile-user {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  .avatar-lg {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+  }
+  
+  .logout-btn-lg {
+    margin-top: 10px;
+    background: transparent;
+    border: none;
+    color: #d00;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .nav-desktop {
+      display: none;
+    }
+  
+    .mobile-btn {
+      display: block;
+    }
+  }
+  
